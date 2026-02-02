@@ -1,0 +1,1 @@
+normal function have the hoisting facility kt allow you to call the function before declaration(known as function as expressioon)
