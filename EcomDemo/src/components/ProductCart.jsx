@@ -1,0 +1,14 @@
+import "./ProductCart.css";
+
+export default function ProductCart({product,addToCart}){
+    return(
+        <div className="a">
+            <img src={product.image} alt={product.name} />
+            <h4> {product.name} </h4>
+            <p> {product.price} </p>(
+
+            <button onClick={()=>addToCart(product)}>Add to Cart</button>
+            
+        </div>
+    );
+}
